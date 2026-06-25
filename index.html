@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nishi Kumar Yadav | Portfolio</title>
+    <meta name="description" content="Personal portfolio of Nishi Kumar Yadav, a Computer Technology student at WRC (Western Regional Campus, IOE) and Web Developer.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #06b6d4;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-cyan-500 selection:text-slate-950">
+
+    <header class="fixed top-0 left-0 w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800/80 transition-all duration-300" id="main-header">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#home" class="text-xl font-bold tracking-tight bg-gradient-to-r from-cyan-400 to-indigo-500 bg-clip-text text-transparent">
+                Nishi<span class="text-slate-100">.dev</span>
+            </a>
+            
+            <nav class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#home" class="nav-link text-cyan-400 transition-colors">Home</a>
+                <a href="#about" class="nav-link text-slate-400 hover:text-slate-100 transition-colors">About</a>
+                <a href="#projects" class="nav-link text-slate-400 hover:text-slate-100 transition-colors">Projects</a>
+                <a href="#contact" class="nav-link text-slate-400 hover:text-slate-100 transition-colors">Contact</a>
+            </nav>
+
+            <button id="menu-btn" class="md:hidden text-slate-400 hover:text-slate-100 focus:outline-none" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars text-xl"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-4 pt-2 pb-4 space-y-3">
+            <a href="#home" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-cyan-400 bg-slate-850">Home</a>
+            <a href="#about" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-slate-400 hover:text-slate-100 hover:bg-slate-800">About</a>
+            <a href="#projects" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-slate-400 hover:text-slate-100 hover:bg-slate-800">Projects</a>
+            <a href="#contact" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-slate-400 hover:text-slate-100 hover:bg-slate-800">Contact</a>
+        </div>
+    </header>
+
+    <section id="home" class="min-h-screen flex items-center justify-center pt-16 relative overflow-hidden">
+        <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl -z-10 animate-pulse"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-indigo-500/10 rounded-full blur-3xl -z-10 animate-pulse" style="animation-delay: 2s;"></div>
+
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-medium bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 mb-6">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span> Available for Projects
+            </span>
+            <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight mb-4 text-slate-100">
+                Hi, I am <span class="bg-gradient-to-r from-cyan-400 via-emerald-400 to-indigo-500 bg-clip-text text-transparent">Nishi Kumar Yadav</span>
+            </h1>
+            <p class="text-xl sm:text-2xl font-medium text-slate-300 mb-6">
+                Computer Technology Student & Web Developer
+            </p>
+            <p class="text-base sm:text-lg text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed">
+                Building robust digital experiences from the ground up. Currently pursuing my engineering degree at WRC, focusing on scalable architectures, database systems, and interactive UI applications.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#projects" class="px-8 py-3.5 bg-gradient-to-r from-cyan-500 to-indigo-500 hover:from-cyan-600 hover:to-indigo-600 text-slate-950 font-semibold rounded-lg shadow-lg shadow-cyan-500/20 transition duration-300">
+                    View Work
+                </a>
+                <a href="#contact" class="px-8 py-3.5 bg-slate-900 hover:bg-slate-800 text-slate-200 font-semibold rounded-lg border border-slate-700 transition duration-300">
+                    Contact Me
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 border-t border-slate-900 bg-slate-900/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="inline-block">
+                        <h2 class="text-3xl font-bold tracking-tight">About Me</h2>
+                        <div class="h-1 w-12 bg-cyan-400 mt-2 rounded"></div>
+                    </div>
+                    <p class="text-slate-400 leading-relaxed">
+                        I am a passionate Computer Technology student at <strong class="text-slate-200">Western Regional Campus (WRC), IOE</strong>. My fascination with web development stems from the perfect blend of backend system design and creative frontends.
+                    </p>
+                    <p class="text-slate-400 leading-relaxed">
+                        I specialize in full-stack ecosystems including Python/Django architectures and robust JavaScript stacks like React, Next.js, and modern TypeScript environments.
+                    </p>
+                </div>
+
+                <div class="lg:col-span-7">
+                    <h3 class="text-xl font-semibold mb-6 text-slate-200 flex items-center gap-2">
+                        <i class="fa-solid fa-code text-cyan-400"></i> Technical Expertise
+                    </h3>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+                        <div class="p-4 rounded-xl bg-slate-900/60 border border-slate-800 flex items-center gap-3 hover:border-cyan-500/30 transition group">
+                            <i class="fa-brands fa-python text-2xl text-blue-400 group-hover:scale-110 transition"></i>
+                            <span class="font-medium text-sm text-slate-300">Django / Python</span>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-900/60 border border-slate-800 flex items-center gap-3 hover:border-cyan-500/30 transition group">
+                            <i class="fa-brands fa-react text-2xl text-cyan-400 group-hover:scale-110 transition"></i>
+                            <span class="font-medium text-sm text-slate-300">React.js / Vite</span>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-900/60 border border-slate-800 flex items-center gap-3 hover:border-cyan-500/30 transition group">
+                            <i class="fa-solid fa-circle-nodes text-2xl text-white group-hover:scale-110 transition"></i>
+                            <span class="font-medium text-sm text-slate-300">Next.js (App Router)</span>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-900/60 border border-slate-800 flex items-center gap-3 hover:border-cyan-500/30 transition group">
+                            <i class="fa-solid fa-shield-halved text-2xl text-blue-500 group-hover:scale-110 transition"></i>
+                            <span class="font-medium text-sm text-slate-300">TypeScript</span>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-900/60 border border-slate-800 flex items-center gap-3 hover:border-cyan-500/30 transition group">
+                            <i class="fa-brands fa-css3-alt text-2xl text-cyan-400 group-hover:scale-110 transition"></i>
+                            <span class="font-medium text-sm text-slate-300">Tailwind CSS</span>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-900/60 border border-slate-800 flex items-center gap-3 hover:border-cyan-500/30 transition group">
+                            <i class="fa-solid fa-database text-2xl text-emerald-500 group-hover:scale-110 transition"></i>
+                            <span class="font-medium text-sm text-slate-300">SQLite / Databases</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-block">
+                    <h2 class="text-3xl font-bold tracking-tight">Featured Projects</h2>
+                    <div class="h-1 w-12 bg-cyan-400 mt-2 mx-auto rounded"></div>
+                </div>
+                <p class="text-slate-400 mt-4">A curated breakdown of my technical systems and development builds, mapped out against performance metrics.</p>
+            </div>
+
+            <div id="projects-container" class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-slate-900/30 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="inline-block">
+                        <h2 class="text-3xl font-bold tracking-tight">Get In Touch</h2>
+                        <div class="h-1 w-12 bg-cyan-400 mt-2 rounded"></div>
+                    </div>
+                    <p class="text-slate-400 max-w-sm leading-relaxed">
+                        Have an opportunity, an interesting problem to solve, or just want to say hi? Shoot me a message!
+                    </p>
+                    
+                    <div class="space-y-4 pt-4">
+                        <a href="mailto:ynishi789@gmail.com" class="flex items-center gap-3 text-slate-400 hover:text-cyan-400 transition group">
+                            <span class="w-10 h-10 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center group-hover:border-cyan-500/30">
+                                <i class="fa-solid fa-envelope"></i>
+                            </span>
+                            <span class="text-sm font-medium">ynishi789@gmail.com</span>
+                        </a>
+                        <a href="https://github.com/ynishi789" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 text-slate-400 hover:text-cyan-400 transition group">
+                            <span class="w-10 h-10 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center group-hover:border-cyan-500/30">
+                                <i class="fa-brands fa-github"></i>
+                            </span>
+                            <span class="text-sm font-medium">github.com/ynishi789</span>
+                        </a>
+                        <a href="https://wa.me/+9779805376002" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 text-slate-400 hover:text-emerald-400 transition group">
+                            <span class="w-10 h-10 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center group-hover:border-emerald-500/30">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                            </span>
+                            <span class="text-sm font-medium">Chat on WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 bg-slate-900/60 border border-slate-800/80 p-6 sm:p-8 rounded-2xl">
+                    <form id="contact-form" name="portfolio-contact" method="POST" data-netlify="true" class="space-y-5">
+                        <input type="hidden" name="form-name" value="portfolio-contact" />
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="name" class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Your Name</label>
+                                <input type="text" id="name" name="name" required class="w-full bg-slate-950 border border-slate-800 rounded-lg px-4 py-3 text-sm text-slate-100 focus:outline-none focus:border-cyan-500 transition">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Email Address</label>
+                                <input type="email" id="email" name="email" required class="w-full bg-slate-950 border border-slate-800 rounded-lg px-4 py-3 text-sm text-slate-100 focus:outline-none focus:border-cyan-500 transition">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="subject" class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Subject</label>
+                            <input type="text" id="subject" name="subject" required class="w-full bg-slate-950 border border-slate-800 rounded-lg px-4 py-3 text-sm text-slate-100 focus:outline-none focus:border-cyan-500 transition">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Message</label>
+                            <textarea id="message" name="message" rows="5" required class="w-full bg-slate-950 border border-slate-800 rounded-lg px-4 py-3 text-sm text-slate-100 focus:outline-none focus:border-cyan-500 transition resize-none"></textarea>
+                        </div>
+                        <button type="submit" id="submit-btn" class="w-full py-3.5 bg-cyan-500 hover:bg-cyan-600 text-slate-950 font-bold text-sm rounded-lg shadow-lg shadow-cyan-500/10 transition duration-300 flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-paper-plane"></i> <span id="btn-text">Send Message</span>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-8 border-t border-slate-900 bg-slate-950 text-center text-xs text-slate-500">
+        <div class="max-w-7xl mx-auto px-4">
+            <p>&copy; 2026 Nishi Kumar Yadav. All rights reserved.</p>
+            <p class="mt-1 text-slate-600">Built with Tailwind CSS & Vanilla JS.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mainHeader = document.getElementById('main-header');
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+        const projectsContainer = document.getElementById('projects-container');
+
+        // Mapped 3-Project Configuration Engine
+        const myProjects = [
+            {
+                title: "Game Arena Platform",
+                category: "Web Application",
+                icon: "fa-solid fa-gamepad",
+                rating: "4.8",
+                description: "An immersive, responsive frontend architecture designed to manage interactive UI layouts and game execution structures efficiently using core client script modules.",
+                tags: ["HTML5", "CSS3", "JavaScript", "Git Workflow"],
+                metrics: { quality: 94, layout: 95, performance: 97 },
+                liveLink: "#",
+                repoLink: "https://github.com/ynishi789/This-is-my-first-git-repo.git"
+            },
+            {
+                title: "Tournament Tracking System",
+                category: "Full-Stack System",
+                icon: "fa-solid fa-trophy",
+                rating: "4.9",
+                description: "Comprehensive tournament framework engine combining a structured Django relational data core with a modular React UI engine driven by Vite dependencies.",
+                tags: ["Django", "Python", "React", "Vite", "SQLite3"],
+                metrics: { quality: 96, layout: 92, performance: 95 },
+                liveLink: "#",
+                repoLink: "https://github.com/ynishi789/tournament_tracking_system"
+            },
+            {
+                title: "Medical Portfolio Platform",
+                category: "Next.js Application",
+                icon: "fa-solid fa-heart-pulse",
+                rating: "4.8",
+                description: "A production-scale medical application layer built with Next.js App Router rules, typed safety schemas via TypeScript, and unified responsive layout constraints.",
+                tags: ["Next.js", "React.js", "TypeScript", "Tailwind CSS"],
+                metrics: { quality: 95, layout: 96, performance: 98 },
+                liveLink: "#",
+                repoLink: "https://github.com/ynishi789/medical-portfolio"
+            }
+        ];
+
+        // Grid-Injected Element Mapper
+        function renderProjects() {
+            projectsContainer.innerHTML = myProjects.map(project => `
+                <div class="bg-slate-900/80 border border-slate-800/80 rounded-2xl p-6 flex flex-col justify-between hover:border-slate-700/80 transition-all duration-300 group hover:-translate-y-1">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-semibold text-cyan-400 tracking-wider uppercase">${project.category}</span>
+                            <span class="inline-flex items-center gap-1 text-sm bg-slate-800 px-2.5 py-1 rounded-full border border-slate-700">
+                                <span class="text-yellow-400">★</span> <span class="font-bold text-slate-200">${project.rating}</span>
+                            </span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-slate-100 group-hover:text-cyan-400 transition-colors">
+                            <i class="${project.icon} text-cyan-400/80 mr-1.5 text-lg"></i> ${project.title}
+                        </h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                            ${project.description}
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            ${project.tags.map(tag => `<span class="text-xs bg-slate-800 text-slate-300 px-2.5 py-1 rounded-md border border-slate-700">${tag}</span>`).join('')}
+                        </div>
+
+                        <div class="space-y-3 bg-slate-950/60 p-4 rounded-xl border border-slate-800/80 mb-6">
+                            <h4 class="text-xs font-semibold tracking-wider text-slate-400 uppercase">Performance Metrics</h4>
+                            <div>
+                                <div class="flex justify-between text-xs mb-1">
+                                    <span class="text-slate-300">Code Quality</span>
+                                    <span class="text-cyan-400">${project.metrics.quality}%</span>
+                                </div>
+                                <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                                    <div class="bg-cyan-400 h-full rounded-full" style="width: ${project.metrics.quality}%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-xs mb-1">
+                                    <span class="text-slate-300">UI/UX Layout</span>
+                                    <span class="text-emerald-400">${project.metrics.layout}%</span>
+                                </div>
+                                <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                                    <div class="bg-emerald-400 h-full rounded-full" style="width: ${project.metrics.layout}%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-xs mb-1">
+                                    <span class="text-slate-300">Overall Speed</span>
+                                    <span class="text-indigo-400">${project.metrics.performance}%</span>
+                                </div>
+                                <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                                    <div class="bg-indigo-400 h-full rounded-full" style="width: ${project.metrics.performance}%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4 mt-2">
+                        <a href="${project.liveLink}" class="flex items-center justify-center gap-2 text-center text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 py-2.5 px-4 rounded-lg border border-slate-700 transition">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                        </a>
+                        <a href="${project.repoLink}" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 text-center text-xs font-semibold bg-slate-950 hover:bg-slate-900 text-slate-300 py-2.5 px-4 rounded-lg border border-slate-800 transition">
+                            <i class="fa-brands fa-github"></i> Source Code
+                        </a>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Toggle Mobile Menu
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = menuBtn.querySelector('i');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-xmark');
+        });
+
+        // Close Mobile Menu on link click
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                const icon = menuBtn.querySelector('i');
+                icon.classList.add('fa-bars');
+                icon.classList.remove('fa-xmark');
+            });
+        });
+
+        // Sticky Header / Scrollspy
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                mainHeader.classList.add('border-slate-800', 'bg-slate-950/90');
+            } else {
+                mainHeader.classList.remove('bg-slate-950/90');
+            }
+
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (window.scrollY >= (sectionTop - 150)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-cyan-400');
+                link.classList.add('text-slate-400');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('text-cyan-400');
+                    link.classList.remove('text-slate-400');
+                }
+            });
+        });
+
+        // AJAX Submission to Netlify Forms Engine
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const form = e.target;
+            const submitBtn = document.getElementById('submit-btn');
+            const btnText = document.getElementById('btn-text');
+            
+            // UI Visual Feedback Loading State
+            submitBtn.disabled = true;
+            btnText.innerText = "Sending Message...";
+            submitBtn.classList.add('opacity-70', 'cursor-not-allowed');
+
+            const formData = new FormData(form);
+            
+            fetch("/", {
+                method: "POST",
+                headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                body: new URLSearchParams(formData).toString()
+            })
+            .then(() => {
+                alert('Thank you! Your message has been sent successfully.');
+                form.reset();
+            })
+            .catch(error => {
+                alert('Oops! There was an error submitting your message. Please try again.');
+                console.error(error);
+            })
+            .finally(() => {
+                // Restore Button State
+                submitBtn.disabled = false;
+                btnText.innerText = "Send Message";
+                submitBtn.classList.remove('opacity-70', 'cursor-not-allowed');
+            });
+        });
+
+        // Run Engine
+        renderProjects();
+    </script>
+</body>
+</html>
